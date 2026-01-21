@@ -1,0 +1,16 @@
+# Invoice Field Extractor - Requirements
+# Hackathon IITG - Document Layout Analysis
+
+# OCR Engine (Offline - No API Cost)
+easyocr>=1.7.0
+
+# Image Processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Core
+Pillow>=10.0.0
+
+# PyTorch (required by EasyOCR)
+torch>=2.0.0
+torchvision>=0.15.0

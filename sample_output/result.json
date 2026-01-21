@@ -1,0 +1,147 @@
+[
+  {
+    "doc_id": "172427893_3_pg11",
+    "fields": {
+      "dealer_name": "Quotation The Odisha Agro Industries Corporation Ltd",
+      "model_name": "Swaraj 744 Fe",
+      "horse_power": 48,
+      "asset_cost": 801815.0,
+      "signature": {
+        "present": true,
+        "bbox": [
+          765,
+          1492,
+          1102,
+          1553
+        ]
+      },
+      "stamp": {
+        "present": true,
+        "bbox": [
+          242,
+          1101,
+          501,
+          1360
+        ]
+      }
+    },
+    "confidence": 1.0,
+    "processing_time_sec": 13.24,
+    "cost_estimate_usd": 0.0
+  },
+  {
+    "doc_id": "172448470_3_pg15",
+    "fields": {
+      "dealer_name": "The Orissa Agro Industries Corporation Ltd",
+      "model_name": null,
+      "horse_power": null,
+      "asset_cost": 234865.0,
+      "signature": {
+        "present": true,
+        "bbox": [
+          907,
+          1372,
+          929,
+          1391
+        ]
+      },
+      "stamp": {
+        "present": true,
+        "bbox": [
+          840,
+          1049,
+          1138,
+          1347
+        ]
+      }
+    },
+    "confidence": 0.67,
+    "processing_time_sec": 22.37,
+    "cost_estimate_usd": 0.0
+  },
+  {
+    "doc_id": "172561841_pg1",
+    "fields": {
+      "dealer_name": "Jhe Odisha Agro Industries Corporation Ltd",
+      "model_name": "50",
+      "horse_power": 50,
+      "asset_cost": 3330184.0,
+      "signature": {
+        "present": true,
+        "bbox": [
+          365,
+          1550,
+          387,
+          1566
+        ]
+      },
+      "stamp": {
+        "present": true,
+        "bbox": [
+          842,
+          1268,
+          1056,
+          1482
+        ]
+      }
+    },
+    "confidence": 1.0,
+    "processing_time_sec": 13.65,
+    "cost_estimate_usd": 0.0
+  },
+  {
+    "doc_id": "172566189_1_pg10",
+    "fields": {
+      "dealer_name": "Zi Sqnalika Sri Amutham Tractors Authorized Dealer For Sonalika Tractor",
+      "model_name": "Sonalika 55",
+      "horse_power": 55,
+      "asset_cost": 628907.0,
+      "signature": {
+        "present": true,
+        "bbox": [
+          256,
+          1392,
+          484,
+          1428
+        ]
+      },
+      "stamp": {
+        "present": true,
+        "bbox": [
+          941,
+          1306,
+          1135,
+          1496
+        ]
+      }
+    },
+    "confidence": 1.0,
+    "processing_time_sec": 10.58,
+    "cost_estimate_usd": 0.0
+  },
+  {
+    "doc_id": "172571502_1_pg21",
+    "fields": {
+      "dealer_name": null,
+      "model_name": "Tafe 738 Lek",
+      "horse_power": 38,
+      "asset_cost": null,
+      "signature": {
+        "present": false,
+        "bbox": null
+      },
+      "stamp": {
+        "present": true,
+        "bbox": [
+          966,
+          1290,
+          1108,
+          1432
+        ]
+      }
+    },
+    "confidence": 0.5,
+    "processing_time_sec": 20.4,
+    "cost_estimate_usd": 0.0
+  }
+]
